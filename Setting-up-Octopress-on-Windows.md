@@ -30,6 +30,9 @@ You next need to install the Ruby Build tools
     - type `ruby dk.rb install` and hit enter
 
 4. You also need python installed. [Install python 2.7.6](https://www.python.org/download/releases/2.7.6/)
+5. Add the python directory you your `PATH`
+6. Install pip: follow instructions here http://jekyll-windows.juthilo.com/3-syntax-highlighting/
+6. Open command prompt and run `python -m pip install Pygments`
 
 You can now proceed with setting up OctoPress, from the command prompt:
 
