@@ -29,6 +29,8 @@ You next need to install the Ruby Build tools
     - type `ruby dk.rb init` and hit enter
     - type `ruby dk.rb install` and hit enter
 
+4. You also need python installed. [Install python 2.7.6](https://www.python.org/download/releases/2.7.6/)
+
 You can now proceed with setting up OctoPress, from the command prompt:
 
 1. `git clone git://github.com/imathis/octopress.git octopress`
