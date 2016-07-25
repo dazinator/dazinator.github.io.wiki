@@ -34,7 +34,11 @@ You next need to install the Ruby Build tools
 6. Install pip: follow instructions here http://jekyll-windows.juthilo.com/3-syntax-highlighting/
 6. Open command prompt and run `python -m pip install Pygments`
 
-You can now proceed with setting up OctoPress, from the command prompt:
+You can now proceed with setting up OctoPress, from the command prompt. Keep in mind the following,
+If you hit certificate issue at the `gem install bundler` step, you can do following as temporary workaround:
+
+`gem sources -r https://rubygems.org/`
+`gem sources -a http://rubygems.org/`
 
 1. `git clone git://github.com/imathis/octopress.git octopress`
 2. `cd octopress`
