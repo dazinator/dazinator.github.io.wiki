@@ -38,6 +38,7 @@ You can now proceed with setting up OctoPress, from the command prompt. Keep in 
 If you hit certificate issue at the `gem install bundler` step, you can do following as temporary workaround:
 
 `gem sources -r https://rubygems.org/`
+
 `gem sources -a http://rubygems.org/`
 
 1. `git clone git://github.com/imathis/octopress.git octopress`
